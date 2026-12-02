@@ -1,0 +1,41 @@
+# Java build outputs
+out/
+build/
+dist/
+installer/
+*.class
+
+# Packaged applications
+*.exe
+*.msi
+*.zip
+
+# Local databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# IDE configurations
+.idea/
+.vscode/
+nbproject/
+*.iml
+
+# Sensitive configuration
+.env
+.env.*
+*.log
+*.jks
+*.p12
+
+# Operating system files
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
