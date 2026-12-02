@@ -1,78 +1,647 @@
-# PayCore — Payroll Management System
+<div align="center">
 
-PayCore is a modern Windows desktop payroll management application built with Java, featuring an interactive dashboard, employee management, salary processing and embedded SQLite storage.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D12,50:123746,100:24DCFF&height=230&section=header&text=PayCore&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Payroll%20Management%20System&descAlignY=60&descSize=20" width="100%" alt="PayCore Payroll Management System" />
 
-## Features
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Swing](https://img.shields.io/badge/Java%20Swing-17232D?style=for-the-badge&logo=openjdk&logoColor=24DCFF)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logoColor=white)
 
-- Interactive payroll analytics dashboard
-- Employee management with CRUD operations
-- Salary calculation and deduction management
-- Payslip generation and printing
-- Payroll reports and CSV exports
-- Activity notifications
-- Customizable workspace settings
-- Editable user profiles
-- Persistent offline database
-- Modern dark interface with expandable navigation
+![Version](https://img.shields.io/badge/Version-1.0.0-24DCFF?style=flat-square)
+![Platform](https://img.shields.io/badge/Platform-Windows%2064--bit-0078D6?style=flat-square)
+![Database](https://img.shields.io/badge/Database-Embedded%20SQLite-59D585?style=flat-square)
+![Architecture](https://img.shields.io/badge/Architecture-Local%20First-FFD500?style=flat-square)
+![GitHub Downloads](https://img.shields.io/github/downloads/farshadfazeen/paycore/total?style=flat-square&color=24DCFF)
+
+### Payroll. Without the complexity.
+
+A modern Java-based desktop payroll management system featuring employee management, salary processing, payslips, reporting and interactive payroll analytics.
+
+<a href="https://paycore-system.netlify.app/">
+  <img src="https://img.shields.io/badge/Visit-Official%20Website-24DCFF?style=for-the-badge&logo=netlify&logoColor=080D12" alt="Official Website" />
+</a>
+
+<a href="https://github.com/farshadfazeen/paycore/releases/download/v1.0.0/PayCore-1.0.0.exe">
+  <img src="https://img.shields.io/badge/Download-Windows%20Installer-59D585?style=for-the-badge&logo=github&logoColor=080D12" alt="Download PayCore" />
+</a>
+
+<a href="https://github.com/farshadfazeen/paycore/releases">
+  <img src="https://img.shields.io/badge/View-Releases-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases" />
+</a>
+
+</div>
+
+---
+
+## Official Website
+
+<div align="center">
+
+<a href="https://paycore-system.netlify.app/">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D12,50:102E3D,100:087F9B&height=170&text=PAYCORE&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Explore%20the%20application%20%7C%20Download%20for%20Windows&descSize=16&descAlignY=70" width="100%" alt="PayCore Official Website" />
+</a>
+
+### [Explore PayCore →](https://paycore-system.netlify.app/)
+
+Visit the official product website to explore application features, view interface screenshots, learn about system requirements and download the Windows desktop application.
+
+[![Website](https://img.shields.io/badge/paycore--system.netlify.app-17232D?style=for-the-badge&logo=netlify&logoColor=24DCFF)](https://paycore-system.netlify.app/)
+
+</div>
+
+---
+
+## Overview
+
+PayCore is a desktop payroll management application designed to simplify employee administration and salary processing through a modern, organised and interactive workspace.
+
+The application combines Java Swing, custom graphical components, JDBC and an embedded SQLite database to provide an independent desktop solution that operates without requiring a separate database server or internet connection.
+
+PayCore provides tools for managing employee information, calculating salaries, reviewing payroll records, generating payslips and analysing payroll activity.
+
+The application is distributed as a Windows installer with a bundled Java runtime, allowing users to install and run the software without separately configuring Java or a database server.
+
+## Key Features
+
+| Feature | Description |
+|---|---|
+| Interactive Dashboard | Payroll metrics, employee statistics and graphical analytics |
+| Employee Management | Create, view, update and delete employee records |
+| Salary Management | Process employee salaries, allowances, overtime and deductions |
+| Payroll Calculations | Calculate gross salary and net salary |
+| Payslip Management | Review and print employee payslips |
+| Payroll Reports | Review payroll records and export information to CSV |
+| Role-Based Access | Administrator, Payroll Officer and Employee demonstration accounts |
+| Activity Centre | Review notifications generated by employee and salary operations |
+| Profile Management | Manage local user profile information |
+| Workspace Settings | Configure and retain workspace preferences |
+| Local Database | Persistent data storage using SQLite |
+| Offline Operation | Application functionality without an internet connection |
+| Windows Installer | Installable desktop application with bundled Java runtime |
+| Product Website | Responsive website with application previews and direct downloads |
+
+## Application Modules
+
+### Dashboard
+
+The dashboard provides a central overview of payroll and employee information.
+
+- Total employee records
+- Payroll statistics
+- Department distribution
+- Salary composition
+- Payroll coverage
+- Custom graphical charts
+- Centralised workspace navigation
+
+### Employee Management
+
+Manage employee information through a dedicated administrative interface.
+
+- Add employee records
+- View employee information
+- Update existing records
+- Delete employee records
+- Browse employee data through structured tables
+
+### Salary Management
+
+Process employee salary information using a simplified payroll calculation model.
+
+- Basic salary
+- Allowances
+- Overtime payments
+- Deductions
+- Gross salary
+- Net salary
+
+### Payslips
+
+Review salary information and generate employee payslips.
+
+- Employee salary details
+- Earnings breakdown
+- Deduction breakdown
+- Net salary information
+- Payslip printing
+
+### Reports
+
+Review and export payroll information for further analysis.
+
+- Employee payroll records
+- Salary information
+- Payroll summaries
+- CSV data export
+
+### Activity Centre
+
+Track successful application operations through a local activity notification system.
+
+- Employee record creation
+- Employee record updates
+- Employee record deletion
+- Salary-related operations
+- Persistent local activity history
+
+### Profile and Settings
+
+Manage personal workspace information and application preferences.
+
+- Profile information
+- Workspace preferences
+- Persistent local configuration
 
 ## Technology Stack
 
-| Component | Technology |
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,sqlite,html,css,js,git,github,netlify,vscode&theme=dark" alt="PayCore Technology Stack" />
+
+</div>
+
+| Technology | Purpose |
 |---|---|
-| User Interface | Java Swing, Graphics2D |
-| Application Logic | Java |
-| Database | SQLite |
-| Database Connectivity | JDBC |
-| Packaging | JPackage, WiX Toolset |
-| Java Development Kit | Microsoft OpenJDK 21 |
+| Java | Core application development and business logic |
+| Java Swing | Desktop graphical user interface |
+| Graphics2D | Custom charts and graphical interface components |
+| JDBC | Database connectivity and SQL operations |
+| SQLite | Embedded persistent database |
+| SQLite JDBC Driver | Communication between Java and SQLite |
+| SLF4J | Logging support |
+| JDK 21 | Java development and runtime environment |
+| JPackage | Native Windows application packaging |
+| WiX Toolset | Windows installer generation |
+| HTML5 | Product website structure |
+| CSS3 | Responsive website design |
+| JavaScript | Website navigation and screenshot gallery |
+| Netlify | Product website hosting |
+| Git | Version control |
+| GitHub | Source code hosting |
+| GitHub Releases | Windows application distribution |
 
-## Installation
+## System Architecture
 
-Download the Windows installer from the [Releases](../../releases) section and follow the installation wizard.
+PayCore follows a local desktop architecture with separate responsibilities for interface components, application operations and database persistence.
 
-No separate Java installation, MySQL server or XAMPP configuration is required.
+```mermaid
+flowchart TD
+    A[User] --> B[Java Swing Interface]
+    B --> C[Authentication and Role Selection]
+    C --> D[Application Workspace]
 
-## Demo Accounts
+    D --> E[Dashboard]
+    D --> F[Employee Management]
+    D --> G[Salary Management]
+    D --> H[Payslips]
+    D --> I[Reports]
+    D --> J[Activity Centre]
+    D --> K[Profile and Settings]
 
-| Role | Username | Password |
-|---|---|---|
-| Administrator | admin | 111 |
-| Payroll Officer | payroll | 222 |
-| Employee | employee | 333 |
+    E --> L[Application Logic]
+    F --> L
+    G --> L
+    H --> L
+    I --> L
 
-## Running from Source
+    L --> M[JDBC Database Layer]
+    M --> N[(Local SQLite Database)]
 
-Requirements:
+    J --> O[Local Activity Storage]
+    K --> P[Local Workspace Preferences]
 
-- JDK 21
-- Windows PowerShell
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\Run-PayCore.ps1
+    style A fill:#080D12,color:#fff,stroke:#24DCFF
+    style B fill:#102E3D,color:#fff,stroke:#24DCFF
+    style D fill:#123746,color:#fff,stroke:#24DCFF
+    style L fill:#17232D,color:#fff,stroke:#59D585
+    style M fill:#102E3D,color:#fff,stroke:#24DCFF
+    style N fill:#087F9B,color:#fff,stroke:#24DCFF
 ```
+
+The application does not require a separate web frontend, REST API, cloud database or remote application server.
+
+## Application Workflow
+
+```mermaid
+flowchart TD
+    A[Launch PayCore] --> B[Login]
+    B --> C{Valid Credentials}
+
+    C -->|No| D[Display Login Error]
+    D --> B
+
+    C -->|Yes| E[Open Workspace]
+    E --> F[Dashboard]
+    F --> G[Manage Employees]
+    F --> H[Process Salaries]
+    F --> I[Review Payslips]
+    F --> J[View Reports]
+
+    G --> K[Save Employee Data]
+    H --> L[Save Salary Records]
+
+    K --> M[(SQLite Database)]
+    L --> M
+
+    K --> N[Activity Notification]
+    L --> N
+
+    style A fill:#080D12,color:#fff,stroke:#24DCFF
+    style B fill:#102E3D,color:#fff,stroke:#24DCFF
+    style F fill:#123746,color:#fff,stroke:#24DCFF
+    style M fill:#087F9B,color:#fff,stroke:#24DCFF
+    style N fill:#195B40,color:#fff,stroke:#59D585
+```
+
+## Payroll Calculation Model
+
+PayCore uses a simplified salary calculation model for demonstration purposes.
+
+### Gross Salary
+
+```text
+Gross Salary = Basic Salary + Allowances + Overtime
+```
+
+### Net Salary
+
+```text
+Net Salary = Gross Salary - Deductions
+```
+
+### Example
+
+| Salary Component | Amount |
+|---|---:|
+| Basic Salary | 50,000 |
+| Allowances | 10,000 |
+| Overtime | 5,000 |
+| Gross Salary | 65,000 |
+| Deductions | 4,000 |
+| Net Salary | 61,000 |
+
+The example illustrates the application's simplified calculation model and does not represent statutory payroll or tax calculations.
 
 ## Database
 
-PayCore automatically creates a local SQLite database at:
+PayCore uses SQLite as its embedded database engine.
 
-`%LOCALAPPDATA%\PayCore\paycore.db`
+The database is automatically created on the user's computer when the application is launched.
 
-Application records remain stored locally.
+### Database Location
 
-## Known Limitations
+```text
+%LOCALAPPDATA%\PayCore\paycore.db
+```
 
-- Authentication uses demonstration credentials.
-- Payroll calculations use a simplified model.
-- Search and refresh functionality require further refinement.
-- The Windows installer is unsigned.
-- This application is intended for portfolio demonstration, not production payroll processing.
+The local database maintains application information, including employee records and salary records.
 
-## Version
+### Database Characteristics
 
-1.0.0
+| Property | Description |
+|---|---|
+| Database Engine | SQLite |
+| Connection Method | JDBC |
+| Storage Type | Local database file |
+| External Server | Not required |
+| Internet Connection | Not required |
+| Data Persistence | Retained between application sessions |
+| Initialisation | Automatic on application launch |
+
+Each computer maintains its own independent database.
+
+The application installer does not distribute the developer's existing payroll records. New users receive an independently initialised local database.
+
+## Authentication and User Roles
+
+PayCore includes three demonstration account types.
+
+| Role | Purpose |
+|---|---|
+| Administrator | Administrative payroll workspace |
+| Payroll Officer | Payroll-related operations |
+| Employee | Employee-oriented workspace |
+
+### Demo Credentials
+
+| Role | Username | Password |
+|---|---|---|
+| Administrator | `admin` | `111` |
+| Payroll Officer | `payroll` | `222` |
+| Employee | `employee` | `333` |
+
+These accounts are intended for application demonstration and evaluation.
+
+Authentication is implemented locally and is not intended to provide production-grade access control.
+
+## Project Structure
+
+```text
+paycore/
+│
+├── assets/
+│   └── images/
+│       └── login-background.png
+│
+├── database/
+│   └── schema.sql
+│
+├── lib/
+│   ├── sqlite-jdbc.jar
+│   ├── slf4j-api.jar
+│   └── slf4j-simple.jar
+│
+├── src/
+│   └── payroll/
+│       └── management/
+│           └── system/
+│               ├── LoginPage.java
+│               ├── Application classes
+│               └── ui/
+│                   ├── ActivityLog.java
+│                   ├── DashboardData.java
+│                   ├── DashboardView.java
+│                   ├── LocalDatabase.java
+│                   ├── LoginView.java
+│                   ├── ModuleView.java
+│                   ├── PayrollStore.java
+│                   ├── UiPolish.java
+│                   ├── WorkspacePrefs.java
+│                   ├── WorkspaceRail.java
+│                   └── WorkspaceView.java
+│
+├── .gitignore
+├── Run-PayCore.ps1
+└── README.md
+```
+
+The application classes under the main package contain the Java forms and application components used by the desktop system.
+
+| Component | Responsibility |
+|---|---|
+| `src/` | Java application source code |
+| `src/payroll/management/system/` | Core application classes and forms |
+| `ui/` | Modern workspace and graphical components |
+| `assets/` | Application graphical resources |
+| `database/schema.sql` | Database schema |
+| `lib/` | Required Java library dependencies |
+| `Run-PayCore.ps1` | PowerShell application launch script |
+| `.gitignore` | Exclusion of generated files and local data |
+
+Generated build files, packaged application files and local databases are excluded from source control.
+
+## Download and Installation
+
+<div align="center">
+
+<a href="https://paycore-system.netlify.app/">
+  <img src="https://img.shields.io/badge/Visit-PayCore%20Website-24DCFF?style=for-the-badge&logo=netlify&logoColor=080D12" alt="PayCore Website" />
+</a>
+
+<a href="https://github.com/farshadfazeen/paycore/releases/download/v1.0.0/PayCore-1.0.0.exe">
+  <img src="https://img.shields.io/badge/Download-PayCore%20v1.0.0-59D585?style=for-the-badge&logo=windows&logoColor=080D12" alt="Download PayCore Installer" />
+</a>
+
+</div>
+
+### Option 1 — Windows Installer
+
+The recommended method for using PayCore is through the packaged Windows application.
+
+1. Visit the [official PayCore website](https://paycore-system.netlify.app/).
+2. Select **Download for Windows**.
+3. Download `PayCore-1.0.0.exe`.
+4. Run the Windows setup wizard.
+5. Complete the installation.
+6. Launch PayCore from the Start menu or desktop shortcut.
+7. Sign in using one of the demonstration accounts.
+
+The installer includes the Java runtime and required application dependencies.
+
+No separate Java installation, XAMPP installation, MySQL server or SQLite server is required.
+
+### System Requirements
+
+| Requirement | Details |
+|---|---|
+| Operating System | Windows 64-bit |
+| Installer Size | Approximately 73 MB |
+| Java Runtime | Included with the installer |
+| Database | Embedded SQLite |
+| Internet Connection | Required for downloading only |
+| External Database Server | Not required |
+
+The Windows installer is unsigned. Windows may display a security warning during installation. Verify the download source before proceeding.
+
+### Option 2 — Run from Source
+
+#### Prerequisites
+
+- Java Development Kit 21
+- Git
+- Windows PowerShell
+
+Clone the repository:
+
+```bash
+git clone https://github.com/farshadfazeen/paycore.git
+cd paycore
+```
+
+Verify the Java installation:
+
+```powershell
+java -version
+javac -version
+```
+
+Create the output directory and compile the Java source files:
+
+```powershell
+New-Item -ItemType Directory -Force out | Out-Null
+
+$sources = Get-ChildItem -Path src -Recurse -Filter *.java |
+    ForEach-Object { $_.FullName }
+
+javac -encoding UTF-8 -cp "lib/*" -d out $sources
+```
+
+Launch the application:
+
+```powershell
+java -cp "out;lib/*" payroll.management.system.LoginPage
+```
+
+The application can also be launched using the PowerShell script included in the repository.
+
+## Application Packaging
+
+PayCore is distributed as a native Windows installer using the Java packaging toolchain.
+
+| Component | Technology |
+|---|---|
+| Source Compilation | Java Compiler |
+| Application Archive | JAR |
+| Application Runtime | Java 21 |
+| Application Packaging | JPackage |
+| Installer Generation | WiX Toolset |
+| Distribution Format | Windows EXE |
+
+### Packaging Workflow
+
+```mermaid
+flowchart LR
+    A[Java Source Code] --> B[Compiled Classes]
+    B --> C[Application JAR]
+    C --> D[JPackage]
+    E[Java Runtime] --> D
+    F[Application Libraries] --> D
+    D --> G[Windows Application Image]
+    G --> H[WiX Toolset]
+    H --> I[Windows EXE Installer]
+    I --> J[GitHub Releases]
+
+    style A fill:#080D12,color:#fff,stroke:#24DCFF
+    style D fill:#102E3D,color:#fff,stroke:#24DCFF
+    style I fill:#195B40,color:#fff,stroke:#59D585
+    style J fill:#17232D,color:#fff,stroke:#24DCFF
+```
+
+The packaged application includes the required Java runtime and library dependencies, simplifying installation for end users.
+
+## Deployment and Distribution
+
+PayCore uses separate distribution channels for the desktop application and its official product website.
+
+```mermaid
+flowchart TD
+    A[Developer] --> B[GitHub Source Repository]
+    A --> C[Windows Installer]
+    A --> D[Product Website]
+
+    C --> E[GitHub Releases]
+    D --> F[Netlify Hosting]
+
+    G[End User] --> F
+    F --> E
+    E --> H[Download PayCore Installer]
+    H --> I[Install and Launch PayCore]
+    I --> J[(Local SQLite Database)]
+
+    style A fill:#080D12,color:#fff,stroke:#24DCFF
+    style B fill:#17232D,color:#fff,stroke:#24DCFF
+    style E fill:#102E3D,color:#fff,stroke:#24DCFF
+    style F fill:#087F9B,color:#fff,stroke:#24DCFF
+    style I fill:#195B40,color:#fff,stroke:#59D585
+    style J fill:#102E3D,color:#fff,stroke:#24DCFF
+```
+
+| Component | Platform |
+|---|---|
+| Application Source Code | GitHub |
+| Windows Installer | GitHub Releases |
+| Official Product Website | Netlify |
+| Desktop Runtime | Windows |
+| Application Database | Local SQLite |
+
+The website provides application information, interface previews and download access. The payroll system itself runs independently on the user's computer.
+
+## Engineering Concepts
+
+PayCore demonstrates practical software development concepts across application design, database integration and software distribution.
+
+| Concept | Implementation |
+|---|---|
+| Object-Oriented Programming | Java classes and application components |
+| Encapsulation | Structured application responsibilities |
+| Event-Driven Programming | Swing event listeners and user interactions |
+| Graphical User Interface | Java Swing and custom UI components |
+| Custom Graphics | Graphics2D visualisations |
+| CRUD Operations | Employee and salary record management |
+| Relational Database | SQLite data storage |
+| Database Connectivity | JDBC |
+| Data Persistence | Local database and preferences |
+| Authentication | Local demonstration login |
+| Role-Oriented Interface | User-specific workspace selection |
+| Data Export | CSV payroll reports |
+| Software Packaging | JPackage and WiX |
+| Version Control | Git and GitHub |
+| Website Deployment | Netlify |
+
+## Validation and Testing
+
+PayCore has undergone development-stage manual validation, including application compilation, database connectivity, application packaging and Windows installer execution.
+
+| Validation Area | Description |
+|---|---|
+| Application Compilation | Java source compilation |
+| Database Integration | SQLite connectivity and initialisation |
+| Authentication | Local demonstration login |
+| Employee Operations | Employee record management |
+| Salary Processing | Salary-related operations |
+| Application Packaging | Windows application image generation |
+| Installer Execution | Native Windows installation |
+| Local Persistence | Data retained across application sessions |
+
+The application remains a portfolio demonstration rather than a production-certified payroll platform.
+
+## Limitations
+
+- Authentication uses local demonstration credentials.
+- Payroll calculations follow a simplified model.
+- Statutory tax, pension and employment-law calculations are not implemented.
+- Employee search and workspace refresh behaviour have known limitations.
+- Application data is stored locally rather than synchronised across devices.
+- The Windows installer is not digitally signed.
+- The product website provides information and download access rather than browser-based payroll processing.
+
+## Version History
+
+| Version | Description |
+|---|---|
+| v1.0.0 | Modern desktop workspace, SQLite integration, payroll modules, activity notifications, local preferences and Windows installer distribution |
+
+## Project Links
+
+| Resource | Link |
+|---|---|
+| Official Website | [PayCore Product Website](https://paycore-system.netlify.app/) |
+| Source Code | [GitHub Repository](https://github.com/farshadfazeen/paycore) |
+| Windows Installer | [Download PayCore](https://github.com/farshadfazeen/paycore/releases/download/v1.0.0/PayCore-1.0.0.exe) |
+| Releases | [GitHub Releases](https://github.com/farshadfazeen/paycore/releases) |
+| Developer GitHub | [farshadfazeen](https://github.com/farshadfazeen) |
+| Developer LinkedIn | [M Farshad](https://www.linkedin.com/in/mfarshad07/) |
+
+---
+
+<div align="center">
 
 ## Developer
 
-Farshad Fazeen
+### M Farshad
 
-[GitHub](https://github.com/farshadfazeen)
+**Software Development | Full-Stack Development | Desktop Applications**
+
+Focused on developing practical software solutions through modern application development, database engineering and intuitive user interfaces.
+
+<a href="https://github.com/farshadfazeen">
+  <img src="https://img.shields.io/badge/GitHub-farshadfazeen-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+</a>
+
+<a href="https://www.linkedin.com/in/mfarshad07/">
+  <img src="https://img.shields.io/badge/LinkedIn-M%20Farshad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
+</a>
+
+<a href="https://paycore-system.netlify.app/">
+  <img src="https://img.shields.io/badge/Website-PayCore-24DCFF?style=for-the-badge&logo=netlify&logoColor=080D12" alt="PayCore Website" />
+</a>
+
+---
+
+**PayCore — Payroll. Without the complexity.**
+
+Copyright © 2026 M Farshad.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D12,50:123746,100:24DCFF&height=110&section=footer" width="100%" alt="PayCore Footer" />
+
+</div>
